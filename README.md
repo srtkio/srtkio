@@ -1,67 +1,65 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:16213e,100:1f6feb&height=210&section=header&text=Sarthak%20Rai&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=I%20build%20things%20that%20prove%20their%20own%20answers&descSize=17&descAlignY=58" alt="Sarthak Rai" />
+<img src="assets/header.svg" width="100%" alt="Sarthak Rai. I build things that prove their own answers. First-year CS and AI student, 3rd at HYPNEXIS'26, Last Bench: 162 students in 4 days.">
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/sarthaklol/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:trojan5779@gmail.com"><b>Email</b></a>
+</p>
 
-<a href="https://github.com/srtkio"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=I+chase+the+ideas+people+call+too+weird;If+it+breaks%2C+I+find+the+exact+line;New+stack+every+hackathon.+Shipped+every+time.;Hackathon+regular+%C2%B7+CTF+player+with+Team+Trojans;Scam+mails+caught+with+evidence%2C+not+vibes;RAGSeal%3A+3rd+place+at+HYPNEXIS+2026;Building+TROJAN%2C+an+ESP32+quadruped+robot;Controlling+my+Mac+with+my+hands+(Wave);First-year+CS+%2B+AI+student" alt="What I do" /></a>
+First-year CS and AI student. I build things that prove their own answers: scam mails caught with the evidence on screen, a wrong RAG answer traced to the part that broke, city complaints closed only when the fix is verified.
 
-<a href="https://www.linkedin.com/in/sarthaklol/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:trojan5779@gmail.com"><img src="https://img.shields.io/badge/Email-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Built%20with-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Built with Claude" />
-<img src="https://komarev.com/ghpvc/?username=srtkio&style=for-the-badge&color=1f6feb&label=Profile+views" alt="Profile views" />
-
-</div>
-
-### Hey, I'm Sarthak 👋
-
-I build things that prove their own answers: scam mails caught with evidence, RAG failures traced to the part that broke, city complaints closed only when the fix is verified.
-
-Hackathon regular · CTF player with Team Trojans · currently building a quadruped robot from scratch.
-
-🥉 Proudest of [**RAGSeal**](https://github.com/srtkio/RAGSeal), which took 3rd place at HYPNEXIS 2026.
+🥉 **3rd place at HYPNEXIS'26** with [RAGSeal](https://github.com/srtkio/RAGSeal), and [Last Bench](https://lastbench-nst.vercel.app), a prep site my batch used for the end-sems: 162 students in 4 days. Last Bench and Wave are still under construction, and I update them constantly.
 
 ### Character sheet
 
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srtkio/srtkio/main/assets/sheet-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/srtkio/srtkio/main/assets/sheet-light.svg" alt="Character sheet. Class: Builder and Bug Hunter. Level: first-year CS + AI. Guild: Team Trojans. Stats: Ideation 20, Debugging 19, Stack range 18, Ship 17, Sleep 3, Touch grass 2. Familiar: Claude (legendary). Quest log: MAILicious, RAGSeal (3rd at HYPNEXIS 2026), CONVERGE, Tokenscope, AgriInspect, Wave v0.2 done; teaching TROJAN to walk." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charsheet-dark.svg">
+  <img src="assets/charsheet-light.svg" width="640" alt="Character sheet. Sarthak Rai, builder and bug hunter, first-year CS and AI, Team Trojans, chaotic shipping. Record: 4 hackathons, 1 podium, Last Bench with 162 students, TROJAN with 3 gaits. Quest log: RAGSeal, MAILicious, CONVERGE, TROJAN, Tokenscope and AgriInspect done; Wave and Last Bench under construction. Familiar: Claude. Gear: MacBook, ESP32 with 8 servos, a webcam that reads hand signs.">
 </picture>
+</p>
 
 ### What I've built
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Wave**](https://github.com/srtkio/wave) | Control your Mac with your hands through the webcam: trackpad-style cursor, pinch to click and drag, hand signs for shortcuts, and a pill that grows out of the notch to show what it did. All on-device. | Swift, SwiftUI, Apple Vision |
-| [**MAILicious**](https://github.com/srtkio/mailicious) · [live](https://mailicious.vercel.app) | Catches fake placement mails and scams inside Gmail before a student replies, pays or clicks. Checks SPF/DKIM/DMARC, links, Google Forms and the company itself, and shows the proof. | TypeScript, Chrome extension, Gemini |
-| [**RAGSeal**](https://github.com/srtkio/RAGSeal) · [live](https://ragseal.vercel.app) | When a RAG answer is wrong, proves whether the retriever or the generator caused it. 🥉 3rd place at HYPNEXIS 2026. | FastAPI, React, Ollama, Groq |
-| [**CONVERGE**](https://github.com/srtkio/converge_trojans) · [live](https://converge-web-ten.vercel.app) | Civic complaint platform: groups duplicate reports, escalates missed SLAs, and closes a case only when evidence proves the fix. Every decision is audited. | Next.js, FastAPI |
-| [**TROJAN**](https://github.com/srtkio/trojan-robot) | An 8-servo ESP32 quadruped built from the Sesame Robot, with from-scratch firmware, a phone remote, CAD and documentation. | C, ESP32, CAD |
-| [**Tokenscope**](https://github.com/srtkio/llm-pipeline-explorer) | Train a BPE tokenizer from scratch, encode sentences, and explore word embeddings in 3D, all in the browser with no server. | TypeScript, transformers.js, UMAP |
-| [**AgriInspect**](https://github.com/srtkio/AgriGrade) | AI-assisted onion quality inspection for procurement centres, built for SIH 2026. AI observes, standards decide, humans stay in control. | Kotlin, computer vision |
+| Project | What it does |
+|---|---|
+| **[RAGSeal](https://github.com/srtkio/RAGSeal)**<br>hackathon · 3rd at HYPNEXIS'26 | When a RAG answer is wrong, proves whether the retriever or the generator caused it. *FastAPI, React, Ollama, Groq.* |
+| **[Last Bench](https://lastbench-nst.vercel.app)**<br>under construction | End-sem prep for my batch: guides, practice banks, written questions with model answers, and Bash problems with a live terminal in the browser. 162 students in 4 days. College sign-in only, so the screenshot below is the preview; the code is private. |
+| **[MAILicious](https://github.com/srtkio/mailicious)** · [demo](https://mailicious.vercel.app)<br>hackathon | Catches fake placement mails in Gmail and shows the evidence: SPF, DKIM and DMARC, links, Google Forms and the company itself. *TypeScript, Chrome extension, Gemini.* |
+| **[CONVERGE](https://github.com/srtkio/converge_trojans)**<br>hackathon · Smart Cities | City complaints that close only when evidence proves the fix: it groups duplicates, escalates missed deadlines and audits every decision. Built with Team Trojans. *Next.js, FastAPI.* |
+| **[TROJAN](https://github.com/srtkio/trojan-robot)**<br>Robotics Club | An 8-servo ESP32 spider-type quadruped on the open-source Sesame Robot, with from-scratch firmware (v3.0): three gaits, a phone remote, tricks and an animated face. *C, ESP32, CAD.* |
+| **[Wave](https://github.com/srtkio/wave)**<br>under construction | Control your Mac with your hands through the webcam: a trackpad-style cursor, pinch to click, hand signs for shortcuts, and a pill that grows out of the notch. All on the device. *Swift, SwiftUI, Apple Vision.* |
+| **[Tokenscope](https://github.com/srtkio/llm-pipeline-explorer)** | Train a BPE tokenizer, encode a sentence and explore word embeddings in 3D, all in the browser. *TypeScript, transformers.js, UMAP.* |
+| **[AgriInspect](https://github.com/srtkio/AgriGrade)**<br>hackathon · SIH 2026 | AI-assisted onion quality inspection for procurement centres: the AI observes, standards decide, humans stay in control. *Kotlin, computer vision.* |
 
-### Stack I've shipped with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,swift,kotlin,c,cpp,html,css,bash&perline=10" alt="TypeScript, JavaScript, Python, Swift, Kotlin, C, C++, HTML, CSS, Bash" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,nodejs,bun,pnpm,fastapi&perline=10" alt="React, Next.js, Vite, Tailwind, Three.js, Node.js, Bun, pnpm, FastAPI" /><br/>
-  <img src="https://skillicons.dev/icons?i=sqlite,postgres,supabase,docker,vercel,arduino,git,vitest&perline=10" alt="SQLite, Postgres, Supabase, Docker, Vercel, Arduino/ESP32, Git, Vitest" />
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lastbench-dark.webp">
+  <img src="assets/lastbench-light.webp" width="720" alt="Last Bench: the home screen with a countdown to the next paper and a departures board of every exam, with the S&AI coding terminal in front.">
+</picture>
+<br><sub>Last Bench, an end-sem snapshot. The countdown dates it.</sub>
 </p>
+
+### Stack
+
+Languages: TypeScript, JavaScript, Python, Swift, Kotlin, C, C++, HTML, CSS, Bash.
 
 | | |
 |---|---|
 | **AI** | Gemini · Claude API · Groq · NVIDIA NIM · Ollama · transformers.js · Apple Vision · Tavily |
 | **Apps** | SwiftUI + AppKit (macOS) · Jetpack Compose + CameraX + Room (Android) · Chrome extensions (MV3) |
-| **Frontend** | React Three Fiber · Leaflet · TanStack · shadcn/ui · Motion · Recharts · React Flow |
-| **Backend** | FastAPI · SQLModel · Next.js route handlers · Google Apps Script |
+| **Frontend** | React · Next.js · Tailwind · React Three Fiber · Leaflet · TanStack · shadcn/ui · Motion · Recharts · React Flow |
+| **Backend** | FastAPI · SQLModel · Postgres · Supabase · Next.js route handlers · Google Apps Script |
 | **Hardware** | ESP32 · servos + OLED · Fusion 360 · CadQuery |
 | **Ship** | Vercel · Render · Docker · pytest · Vitest · ESLint |
 
 ### Currently exploring
 
-- 🖐️ **Hand tracking on the Mac**: cursor control, hand-sign shortcuts and a notch HUD with Apple Vision ([*Wave*](https://github.com/srtkio/wave))
-- 🦿 **Robotics**: gaits, servos and firmware for an ESP32 quadruped
-- 🧠 **Local LLMs**: running, tracing and breaking them on my own laptop
-- 🕵️ **CTFs and forensics** with Team Trojans
-- 🎨 Making tools that look like a real designer touched them
+- Hand tracking on the Mac: cursor control, hand-sign shortcuts and a notch HUD with Apple Vision ([Wave](https://github.com/srtkio/wave), under construction)
+- Robotics: gaits, servos and firmware for an ESP32 quadruped
+- Local LLMs: running, tracing and breaking them on my own laptop
+- CTFs and forensics with Team Trojans
+- Making tools that look like a designer touched them
+- Next up: the Goa Buildathon, 36 hours in North Goa, January 2027
 
 ### Who am I without Claude?
 
@@ -70,26 +68,20 @@ Hackathon regular · CTF player with Team Trojans · currently building a quadru
 $ the same guy who finds the bug. just slower.
 
 > ...and with Claude?
-$ 8 shipped projects in 6 months, a robot dog and a Mac I control by waving at it 🚀
+$ 3rd at HYPNEXIS'26, a study site with 162 students in 4 days, an 8-servo spider-bot on firmware v3.0, and a Mac I control by waving at it
 ```
 
-Claude writes a lot of my code, and my commits say so. Deciding what to build, how the pieces fit and why it broke at 3 am is on me.
+Claude writes a lot of my code, and most of my commits say so. Deciding what to build, how the pieces fit and why it broke at 3 am is on me.
 
-### Numbers
+### Things I'm building
 
-<div align="center">
-
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=srtkio&hide_border=true&theme=github-dark-blue" />
-  <img src="https://streak-stats.demolab.com?user=srtkio&hide_border=true" alt="Contribution streak" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/strip-dark.svg">
+  <img src="assets/strip-light.svg" width="760" alt="TROJAN, an 8-servo ESP32 spider-bot seen from above, trotting. Wave, under construction: a hand waves at the webcam and a pill grows out of the Mac notch showing the action.">
 </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srtkio/srtkio/main/assets/lab-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/srtkio/srtkio/main/assets/lab-light.svg" alt="TROJAN, my robot dog, trotting; Wave's notch pill cycling Cursor on, Next track, Play / Pause, Screenshot" />
-</picture>
+TROJAN walks with the gait code from its own firmware (crawl, trot, run). Wave and Last Bench are under construction, and I change them constantly.
 
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,45:16213e,100:0d1117&height=110&section=footer" alt="" />
+<img src="assets/footer.svg" width="100%" alt="">
