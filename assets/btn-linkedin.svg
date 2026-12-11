@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135 44" role="img" aria-labelledby="t d">
+<title id="t">LinkedIn</title>
+<desc id="d">LinkedIn</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.anim{display:none}}</style>
+<defs><linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#4f8cff" stop-opacity=".9"/><stop offset="1" stop-color="#27d3e6" stop-opacity=".9"/></linearGradient></defs>
+<rect x=".75" y=".75" width="133.8" height="42.5" rx="21.25" fill="#0c1424" stroke="url(#bd)" stroke-width="1.5"/><rect x="18" y="12" width="20" height="20" rx="5" fill="#4f8cff"/><text x="28" y="27" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">in</text><text x="52.0" y="28.5" font-size="15" font-weight="700" fill="#f2f6fc" textLength="65.3" lengthAdjust="spacingAndGlyphs">LinkedIn</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 44" role="img" aria-labelledby="t d">
+<title id="t">Last Bench</title>
+<desc id="d">Last Bench</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.anim{display:none}}</style>
+<defs><linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#4f8cff" stop-opacity=".9"/><stop offset="1" stop-color="#27d3e6" stop-opacity=".9"/></linearGradient></defs>
+<rect x=".75" y=".75" width="154.1" height="42.5" rx="21.25" fill="#0c1424" stroke="url(#bd)" stroke-width="1.5"/><circle cx="28" cy="22" r="10" fill="none" stroke="#3ddc97" stroke-width="2"/><path d="M24.5 25.5l7-7M26 18.5h5.5V24" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="52.0" y="28.5" font-size="15" font-weight="700" fill="#f2f6fc" textLength="85.6" lengthAdjust="spacingAndGlyphs">Last Bench</text>
+</svg>

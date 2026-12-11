@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 44" role="img" aria-labelledby="t d">
+<title id="t">Email</title>
+<desc id="d">Email</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.anim{display:none}}</style>
+<defs><linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#4f8cff" stop-opacity=".9"/><stop offset="1" stop-color="#27d3e6" stop-opacity=".9"/></linearGradient></defs>
+<rect x=".75" y=".75" width="111.0" height="42.5" rx="21.25" fill="#0c1424" stroke="url(#bd)" stroke-width="1.5"/><rect x="17" y="14" width="22" height="16" rx="3" fill="none" stroke="#27d3e6" stroke-width="2"/><path d="M18 16l10 8 10-8" fill="none" stroke="#27d3e6" stroke-width="2" stroke-linejoin="round"/><text x="52.0" y="28.5" font-size="15" font-weight="700" fill="#f2f6fc" textLength="42.5" lengthAdjust="spacingAndGlyphs">Email</text>
+</svg>
