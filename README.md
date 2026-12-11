@@ -18,11 +18,17 @@ Claude writes much of my code, and most of my commits say so. I decide what gets
 
 ## What I do
 
+<picture>
+<source media="(max-width: 640px)" srcset="assets/services-m.svg">
 <img src="assets/services.svg" width="100%" alt="Three areas. AI that shows its evidence: RAG evaluation, scam-mail checks and complaint triage, built with Python, FastAPI, Ollama and Gemini. Apps and web products: a study platform for 162 students, a hand-gesture Mac app and Chrome extensions, built with React, Next.js, Swift and Supabase. Embedded and robotics: ESP32 firmware written from scratch, servo gaits and CAD for an 8-servo walking quadruped.">
+</picture>
 
 ## Tech stack
 
+<picture>
+<source media="(max-width: 640px)" srcset="assets/stack-m.svg">
 <img src="assets/stack.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, Swift, Kotlin, C, C++. Web and backend: React, Next.js, FastAPI, Node.js, Tailwind CSS, Supabase, PostgreSQL. AI: Gemini, Claude API, Ollama, Groq, transformers.js, Apple Vision. Hardware and tools: ESP32, Arduino, Fusion 360, Git, GitHub, Docker, Vercel.">
+</picture>
 
 ## Selected work
 
