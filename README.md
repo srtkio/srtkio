@@ -80,22 +80,8 @@ Claude writes a lot of my code, and my commits say so. Deciding what to build, h
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=srtkio&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=github_dark" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=srtkio&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=srtkio&layout=compact&langs_count=8&hide_border=true&theme=github_dark" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srtkio&layout=compact&langs_count=8&hide_border=true" alt="Top languages" />
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=srtkio&hide_border=true&theme=github-dark-blue" />
   <img src="https://streak-stats.demolab.com?user=srtkio&hide_border=true" alt="Contribution streak" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=srtkio&theme=github-compact&hide_border=true&area=true" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=srtkio&theme=minimal&hide_border=true&area=true" alt="Contribution activity" />
 </picture>
 
 <picture>
