@@ -68,7 +68,8 @@ Languages: TypeScript, JavaScript, Python, Swift, Kotlin, C, C++, HTML, CSS, Bas
 $ the same guy who finds the bug. just slower.
 
 > ...and with Claude?
-$ 3rd at HYPNEXIS'26, a study site with 162 students in 4 days, an 8-servo spider-bot on firmware v3.0, and a Mac I control by waving at it
+$ 3rd at HYPNEXIS'26, a study site with 162 students in 4 days,
+  an 8-servo spider-bot on firmware v3.0, and a Mac I control by waving at it
 ```
 
 Claude writes a lot of my code, and most of my commits say so. Deciding what to build, how the pieces fit and why it broke at 3 am is on me.
