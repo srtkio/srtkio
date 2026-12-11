@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Sarthak Rai. I build things that prove their own answers. TROJAN, an 8-servo spider-type robot, walks on a grid using the gait code from its own firmware.">
+  <source media="(max-width: 640px)" srcset="assets/hero-m.svg">
+  <img src="assets/hero.svg" width="100%" alt="Sarthak Rai. I build things that prove their own answers. TROJAN, an 8-servo spider-type robot, walks on a grid using the gait code from its own firmware.">
 </picture>
 
 [LinkedIn](https://www.linkedin.com/in/sarthaklol/) · [Email](mailto:trojan5779@gmail.com)
