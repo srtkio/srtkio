@@ -23,9 +23,9 @@ Claude writes a lot of my code, and my commits say so. What to build, how the pi
   <img src="assets/lastbench-light.webp" width="100%" alt="Last Bench: the home screen with a boarding-pass countdown to the next paper and a departures board of every exam, with the S&AI coding terminal in front.">
 </picture>
 
-An end-sem prep site I built for my own batch (NST CS+AI, Sem 1) in the week before exams.
+An end-sem prep site I built for my own batch (NST CS+AI, Sem 1). I started it the day before the first paper and have updated it through the exams.
 
-- **A boarding pass for every paper.** A live countdown to the next exam, your room, your friends' rooms, and how many practice questions you got right.
+- **A boarding pass for every paper.** A live countdown to the next exam, your exam room and your friends' rooms once the seat plan is out, and how many practice questions you got right.
 - **Study material per subject.** Maths I has a 13-chapter guide, 330 practice questions and all 19 lab sheets. Social Comm has 17 chapters, 63 practice questions, 52 written questions with model answers and a 40-mark mock paper. S&AI has a 144-question bank and 27 Newton-style Bash problems with hidden tests, next to a real Linux terminal in the browser. Self & Society has a guide and practice.
 - **The batch rates each paper after the exam.** Everyone who voted sees the overall vibe and the answers question by question.
 - **Friends, a suggestion box and a stats page** that only I can open.
@@ -38,7 +38,7 @@ Numbers are from 11 Dec 2026, 06:34 IST. They are aggregates: nothing is per stu
 
 - **162 students joined in 4 days.** 21 on 8 Dec, 114 on 9 Dec (the day of the first paper), 24 on 10 Dec.
 - **82 different people used it between 10 and 11 Dec.** 73 were active on 10 Dec, and 48 by 06:30 on the morning of the Maths paper.
-- **4,844 practice answers graded, 82% right.** Self & Society: 3,733 answers from 87 people, 83% right. Maths I: 1,102 answers from 83 people, about 78% right (68% of the questions are graded exactly, the rest approximately).
+- **4,844 practice answers graded, 82% right.** Self & Society: 3,733 answers from 87 people, 83% right. Maths I: 1,102 answers from 83 people, about 78% right (68% of the answers are graded exactly, the rest approximately).
 - **2,801 minutes on the site since 10 Dec.** 2,413 of them (86%) went to Maths, whose paper was on 11 Dec.
 - **89 friendships and 488 chat messages** between students.
 - **57 students rated the Self & Society paper:** 28 said "ate", 12 "finished", 11 "decent", 5 "mid", 1 "cooked".
