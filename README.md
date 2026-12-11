@@ -112,14 +112,14 @@ Dates come from commits and repo history. Orange bars are hackathons, and the pu
 
 ## Receipts
 
-| Claim | How to check it | Status |
-|---|---|---|
-| TROJAN walks in three gaits | `gait.h` and the walking video are in the repo, and the header animation runs the same code | Public repo |
-| MAILicious checks SPF, DKIM, DMARC, links, Google Forms and the company | The checks are in the source, and the demo is live | Public repo, live demo |
-| CONVERGE closes a case only when evidence proves the fix | The rules and the audit trail are in the code, with screenshots in its README | Public repo |
-| Wave runs on the device | Search its Swift source for `URLSession` or `URLRequest`: nothing | Public repo |
-| RAGSeal took 3rd place at HYPNEXIS'26 | No public page I can link to | Self-reported |
-| 162 students joined Last Bench in 4 days | Counted from the app's own database on 11 Dec; the repo is private | Self-reported |
+| Claim | Receipt |
+|---|---|
+| TROJAN walks in three gaits | **Public repo.** `gait.h` and the walking video are in it, and the header animation runs the same code. |
+| MAILicious checks SPF, DKIM, DMARC, links, Google Forms and the company | **Public repo, live demo.** The checks are in the source. |
+| CONVERGE closes a case only when evidence proves the fix | **Public repo.** The rules and the audit trail are in the code, with screenshots in its README. |
+| Wave runs on the device | **Public repo.** Search its Swift source for `URLSession` or `URLRequest`: nothing. |
+| RAGSeal took 3rd place at HYPNEXIS'26 | **Self-reported.** No public page I can link to. |
+| 162 students joined Last Bench in 4 days | **Self-reported.** Counted from the app's own database on 11 Dec; the repo is private. |
 
 <details>
 <summary><b>Toolbelt</b></summary>
