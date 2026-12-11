@@ -118,7 +118,7 @@ Dates come from commits and repo history. Orange bars are hackathons, and the pu
 | MAILicious checks SPF, DKIM, DMARC, links, Google Forms and the company | The checks are in the source, and the demo is live | Public repo, live demo |
 | CONVERGE closes a case only when evidence proves the fix | The rules and the audit trail are in the code, with screenshots in its README | Public repo |
 | Wave runs on the device | Search its Swift source for `URLSession` or `URLRequest`: nothing | Public repo |
-| RAGSeal took 3rd place at HYPNEXIS'26 | A team result | Self-reported |
+| RAGSeal took 3rd place at HYPNEXIS'26 | No public page I can link to | Self-reported |
 | 162 students joined Last Bench in 4 days | Counted from the app's own database on 11 Dec; the repo is private | Self-reported |
 
 <details>
