@@ -1,109 +1,57 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:16213e,100:1f6feb&height=210&section=header&text=Sarthak%20Rai&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=I%20build%20things%20that%20prove%20their%20own%20answers&descSize=17&descAlignY=58" alt="Sarthak Rai" />
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sarthak Rai</h1>
 
-<div align="center">
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<a href="https://github.com/srtkio"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=I+chase+the+ideas+people+call+too+weird;If+it+breaks%2C+I+find+the+exact+line;New+stack+every+hackathon.+Shipped+every+time.;Hackathon+regular+%C2%B7+CTF+player+with+Team+Trojans;Scam+mails+caught+with+evidence%2C+not+vibes;RAGSeal%3A+3rd+place+at+HYPNEXIS+2026;Building+TROJAN%2C+an+ESP32+quadruped+robot;Controlling+my+Mac+with+my+hands+(Wave);First-year+CS+%2B+AI+student" alt="What I do" /></a>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-<a href="https://www.linkedin.com/in/sarthaklol/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:trojan5779@gmail.com"><img src="https://img.shields.io/badge/Email-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Built%20with-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Built with Claude" />
-<img src="https://komarev.com/ghpvc/?username=srtkio&style=for-the-badge&color=1f6feb&label=Profile+views" alt="Profile views" />
-
-</div>
-
-### Hey, I'm Sarthak 👋
-
-I build things that prove their own answers: scam mails caught with evidence, RAG failures traced to the part that broke, city complaints closed only when the fix is verified.
-
-Hackathon regular · CTF player with Team Trojans · currently building a quadruped robot from scratch.
-
-🥉 Proudest of [**RAGSeal**](https://github.com/srtkio/RAGSeal), which took 3rd place at HYPNEXIS 2026.
-
-### Character sheet
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srtkio/srtkio/main/assets/sheet-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/srtkio/srtkio/main/assets/sheet-light.svg" alt="Character sheet. Class: Builder and Bug Hunter. Level: first-year CS + AI. Guild: Team Trojans. Stats: Ideation 20, Debugging 19, Stack range 18, Ship 17, Sleep 3, Touch grass 2. Familiar: Claude (legendary). Quest log: MAILicious, RAGSeal (3rd at HYPNEXIS 2026), CONVERGE, Tokenscope, AgriInspect, Wave v0.2 done; teaching TROJAN to walk." />
-</picture>
-
-### What I've built
-
-| Project | What it does | Stack |
-|---|---|---|
-| [**Wave**](https://github.com/srtkio/wave) | Control your Mac with your hands through the webcam: trackpad-style cursor, pinch to click and drag, hand signs for shortcuts, and a pill that grows out of the notch to show what it did. All on-device. | Swift, SwiftUI, Apple Vision |
-| [**MAILicious**](https://github.com/srtkio/mailicious) · [live](https://mailicious.vercel.app) | Catches fake placement mails and scams inside Gmail before a student replies, pays or clicks. Checks SPF/DKIM/DMARC, links, Google Forms and the company itself, and shows the proof. | TypeScript, Chrome extension, Gemini |
-| [**RAGSeal**](https://github.com/srtkio/RAGSeal) · [live](https://ragseal.vercel.app) | When a RAG answer is wrong, proves whether the retriever or the generator caused it. 🥉 3rd place at HYPNEXIS 2026. | FastAPI, React, Ollama, Groq |
-| [**CONVERGE**](https://github.com/srtkio/converge_trojans) · [live](https://converge-web-ten.vercel.app) | Civic complaint platform: groups duplicate reports, escalates missed SLAs, and closes a case only when evidence proves the fix. Every decision is audited. | Next.js, FastAPI |
-| [**TROJAN**](https://github.com/srtkio/trojan-robot) | An 8-servo ESP32 quadruped built from the Sesame Robot, with from-scratch firmware, a phone remote, CAD and documentation. | C, ESP32, CAD |
-| [**Tokenscope**](https://github.com/srtkio/llm-pipeline-explorer) | Train a BPE tokenizer from scratch, encode sentences, and explore word embeddings in 3D, all in the browser with no server. | TypeScript, transformers.js, UMAP |
-| [**AgriInspect**](https://github.com/srtkio/AgriGrade) | AI-assisted onion quality inspection for procurement centres, built for SIH 2026. AI observes, standards decide, humans stay in control. | Kotlin, computer vision |
-
-### Stack I've shipped with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,swift,kotlin,c,cpp,html,css,bash&perline=10" alt="TypeScript, JavaScript, Python, Swift, Kotlin, C, C++, HTML, CSS, Bash" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,nodejs,bun,pnpm,fastapi&perline=10" alt="React, Next.js, Vite, Tailwind, Three.js, Node.js, Bun, pnpm, FastAPI" /><br/>
-  <img src="https://skillicons.dev/icons?i=sqlite,postgres,supabase,docker,vercel,arduino,git,vitest&perline=10" alt="SQLite, Postgres, Supabase, Docker, Vercel, Arduino/ESP32, Git, Vitest" />
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=srtkio"><img src="https://www.gitskins.com/api/section/stats?username=srtkio&theme=github-dark&mode=dark" alt="srtkio's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=srtkio&theme=nightowl&hide_border=true&cache_seconds=86400" alt="srtkio's GitHub Streak" width="49%" />
 </p>
 
-| | |
-|---|---|
-| **AI** | Gemini · Claude API · Groq · NVIDIA NIM · Ollama · transformers.js · Apple Vision · Tavily |
-| **Apps** | SwiftUI + AppKit (macOS) · Jetpack Compose + CameraX + Room (Android) · Chrome extensions (MV3) |
-| **Frontend** | React Three Fiber · Leaflet · TanStack · shadcn/ui · Motion · Recharts · React Flow |
-| **Backend** | FastAPI · SQLModel · Next.js route handlers · Google Apps Script |
-| **Hardware** | ESP32 · servos + OLED · Fusion 360 · CadQuery |
-| **Ship** | Vercel · Render · Docker · pytest · Vitest · ESLint |
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=srtkio&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=srtkio&theme=github-dark&mode=dark" alt="Sarthak Rai's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=srtkio&theme=github-dark&mode=dark" alt="srtkio's Activity Graph" />
+</p>
 
-### Currently exploring
+## 🛠️ Languages & Tools
 
-- 🖐️ **Hand tracking on the Mac**: cursor control, hand-sign shortcuts and a notch HUD with Apple Vision ([*Wave*](https://github.com/srtkio/wave))
-- 🦿 **Robotics**: gaits, servos and firmware for an ESP32 quadruped
-- 🧠 **Local LLMs**: running, tracing and breaking them on my own laptop
-- 🕵️ **CTFs and forensics** with Team Trojans
-- 🎨 Making tools that look like a real designer touched them
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-### Who am I without Claude?
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-```console
-> who are you without Claude?
-$ the same guy who finds the bug. just slower.
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-> ...and with Claude?
-$ 8 shipped projects in 6 months, a robot dog and a Mac I control by waving at it 🚀
-```
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-Claude writes a lot of my code, and my commits say so. Deciding what to build, how the pieces fit and why it broke at 3 am is on me.
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-### Numbers
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=srtkio&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=srtkio&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=srtkio&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=srtkio&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=github_dark" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=srtkio&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=srtkio&layout=compact&langs_count=8&hide_border=true&theme=github_dark" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srtkio&layout=compact&langs_count=8&hide_border=true" alt="Top languages" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=srtkio&hide_border=true&theme=github-dark-blue" />
-  <img src="https://streak-stats.demolab.com?user=srtkio&hide_border=true" alt="Contribution streak" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=srtkio&theme=github-compact&hide_border=true&area=true" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=srtkio&theme=minimal&hide_border=true&area=true" alt="Contribution activity" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srtkio/srtkio/main/assets/lab-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/srtkio/srtkio/main/assets/lab-light.svg" alt="TROJAN, my robot dog, trotting; Wave's notch pill cycling Cursor on, Next track, Play / Pause, Screenshot" />
-</picture>
-
-
+  <!---->
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,45:16213e,100:0d1117&height=110&section=footer" alt="" />
+<p align="center"><sub>Sarthak Rai · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=srtkio">GitSkins</a></sub></p>
